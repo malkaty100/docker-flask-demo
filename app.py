@@ -16,7 +16,7 @@ students = [
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome to the QA Students API",
+        "message": "Welcome to the QA Students API, made by Malka",
         "version": "1.0"
     })
 
