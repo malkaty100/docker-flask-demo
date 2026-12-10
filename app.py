@@ -5,7 +5,7 @@ from flask import Flask, jsonify
 
 load_dotenv()
 app = Flask(__name__)
-
+print(5)
 students = [
     {"id": 1, "name": "Alice", "course": "QA Automation"},
     {"id": 2, "name": "Bob", "course": "DevOps"},

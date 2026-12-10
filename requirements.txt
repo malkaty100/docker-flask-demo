@@ -1,2 +1,4 @@
 Flask==3.1.2
+#kk
 python-dotenv==1.1.1
+pytest

@@ -1,0 +1,11 @@
+{
+
+"test_users": [
+
+{"username": "alice", "role": "admin"},
+
+{"username": "bob", "role": "user"}
+
+]
+
+}
